@@ -131,4 +131,6 @@ At 3 cm the steak stays on the gas the whole way. There is no oven step.
 
 **Computed from a rule.** Steak salt is 1 g per 100 g. The rate is the short-brine judgment. The grams are the scale.
 
-**Asserted, not measured in this kitchen.** Oil 10 ml. Pull at 50 °C. Carryover of about 4–6 °C across an uncovered rest, aimed at a landed eye of 54–56 °C. First looks: dry 1 hour, pan heat until the oil smokes, fat cap 45 seconds, first face 90 seconds, second face 60 seconds, rest probe at 4 minutes. None of these were timed on this pan.
+**Cooked in this kitchen (2026-11-28).** Came out fine. Exact carryover degrees from the 50 °C pull and sear timings were not logged separately.
+
+**Asserted, not weighed or timed on this pan.** Oil 10 ml. Pull at 50 °C. Carryover of about 4–6 °C across an uncovered rest, aimed at a landed eye of 54–56 °C. First looks: dry 1 hour, pan heat until the oil smokes, fat cap 45 seconds, first face 90 seconds, second face 60 seconds, rest probe at 4 minutes.
