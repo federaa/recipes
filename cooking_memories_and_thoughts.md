@@ -165,7 +165,7 @@ sweetest and palest; a **jūwari kōji** (甘口つぶ), high-kōji rice miso, u
 **awase** (合わせ, 減塩), nuttier and earthier, low-salt.
 
 The wine collection lives in CellarTracker. A full export sits in this folder as
-`cellartracker-export-2026-09-16.csv`, 159 unique wines and 990 bottles, pulled 2026-09-16.
+`cellartracker-export-2026-11-28.csv`, 193 rows and 1,133 bottles on hand (plus 24 pending), pulled 2026-11-28.
 Reference it for any pairing question. Strong in Hiyu and Tzum (Hood River natural), Tissot (Jura), Henschke (Eden
 Valley), Emidio Pepe, Paolo Bea, and select Bordeaux. The uploaded export may lag the actual cellar,
 so corrections from the cook are authoritative. Standing pairing note: umami-forward marinades
@@ -202,7 +202,7 @@ There are two clones, `~/Developer/recipes` on the Mac and `/home/dev/Developer/
   head, about twice a usual portion. One of the two numbers is off. The cook decides which.
 - Decide whether the 6-leg miso braise (two enameled braisers, braise-in-two / finish-as-one) gets
   promoted to the canonical recipe and propagated to its cook-live HTML.
-- Keep the CellarTracker export fresh. Last pulled 2026-09-16. A `cellartracker` MCP was said
+- Keep the CellarTracker export fresh. Last pulled 2026-11-28. A `cellartracker` MCP was said
   to be wired into Claude Code, but on 2026-11-10 none was configured on the Mac checked. Confirm
   it is there before counting on a live pull.
 - Beef chili for the 8.5 qt has been cooked; what it taught is above. The uncovered window and the

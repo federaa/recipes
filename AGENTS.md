@@ -27,7 +27,7 @@ Assume the tool is already here. Name the vessel by the job it does.
 
 Metric only. No conversions in the method.
 
-Pairing questions use `cellartracker-export-2026-09-16.csv`. The cook's correction beats the export. Read `cooking_memories_and_thoughts.md` before departing from a tested recipe. The principles in that file have already been paid for, including the bourguignon post-mortem.
+Pairing questions use `cellartracker-export-2026-11-28.csv`. The cook's correction beats the export. Read `cooking_memories_and_thoughts.md` before departing from a tested recipe. The principles in that file have already been paid for, including the bourguignon post-mortem.
 
 ## What a recipe is
 
