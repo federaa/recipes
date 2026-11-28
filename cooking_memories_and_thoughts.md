@@ -62,6 +62,8 @@ finish the job later. That boil is done before the chili starts. The short 2-min
 the quick soak. The bag was 16 oz (454 g). Cook the whole bag; it should land near the 950 g
 this pot wants. A 32 oz bag is about twice the cooked beans the pot wants.
 
+**Pan-seared ribeye & cremini mushroom cream pepper.** Cooked on 2026-11-28. The sauce was quite good, ran a little thick, and wanted a little more acid. Two structural causes showed up in the card: reducing 160 ml of 36% cream to "a shade thicker than you want to spoon" assumed the seared mushrooms would loosen it back down, when dry-seared mushrooms barely shed water while lemon, 30 g cold butter, and holding all tighten cream; and tasting for lemon *before* mounting 30 g of butter under-dosed the acid against the finished fat load. Pull cream reductions a shade loose when lemon and a butter mount follow, and always do the final acid check *after* the butter goes in.
+
 ---
 
 ## The bourguignon post-mortem — kept deliberately
@@ -187,7 +189,7 @@ There are two clones, `~/Developer/recipes` on the Mac and `/home/dev/Developer/
 
 ## Open threads
 
-- Pan-seared ribeye and cremini mushroom cream pepper are written, not cooked, as two cards. The steak is 3 cm, pan only. Pull at 50 °C so the uncovered rest lands the eye at 54–56 °C. That carryover, and the sauce doses, have not been through this kitchen.
+- Pan-seared ribeye and cremini mushroom cream pepper were cooked on 2026-11-28. The sauce was good, a little thick, and wanted more acid; the sauce card is now adjusted (cream pulled looser at 2–4 min, base lemon 15 → 20 ml, final lemon check moved after the 30 g butter mount) and needs a second cook to confirm. Ribeye carryover from the 50 °C pull is still unlogged.
 - Beef bourguignon's working method is cooked and good, at 175 °C on the Miele's convection, on the 1.36 kg batch. The card is now scaled to the Staub oval 37 cm, 8 L (sold as 8.5 qt): 2.00 kg, 750 ml wine, 375 ml stock. That scale has not been cooked. The red-team proposals at the foot of the card are untested, so try them one at a time or not at all.
 - North African mushroom & onion shakshuka was cooked on 2026-11-28 in the Le Creuset 3.5 qt braiser and was great; red bell pepper has been cut in half (200 g → 100 g) on both files. Exact reduction and egg-carryover minutes are still unlogged.
 - Hotteok Dutch baby, written and not yet cooked: NYT 6648's 3-egg / 65 g flour / 120 g milk ratio on a 25–26 cm cast-iron skillet at 200 °C convection, with a 15–20 minute batter rest, a stovetop brown-butter dark-sugar-nut filling built off-heat while it bakes, and fresh lemon or yuzu at the table. After the first cook, file the actual bake time to pull, rim height, and whether the sugar-to-citrus balance wants adjusting.

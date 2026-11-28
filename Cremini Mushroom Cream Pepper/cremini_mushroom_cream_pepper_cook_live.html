@@ -429,7 +429,7 @@
         <li><span class="ing">Black pepper, cracked</span><span class="amt">6 g</span></li>
         <li><span class="ing">Cognac or brandy if that bottle is open; otherwise a dry white</span><span class="amt">50 ml</span></li>
         <li><span class="ing">Heavy cream, 36% or higher</span><span class="amt">160 ml</span></li>
-        <li><span class="ing">Lemon juice. 15 ml off the heat. Up to 10 ml more from the same lemon, only if the first still tastes heavy</span><span class="amt">15 ml</span></li>
+        <li><span class="ing">Lemon juice. 20 ml off the heat. Up to 10 ml more from the same lemon after the butter mount, only if it still tastes heavy</span><span class="amt">20 ml</span></li>
         <li><span class="ing">Unsalted butter, cold. 30 g. Off the heat, after the lemon, whisk it in until the sauce looks glossy and coats a spoon</span><span class="amt">30 g</span></li>
       </ul>
       <div class="grp">Leave in the cupboard until a step names it</div>
@@ -645,10 +645,10 @@ const STEPS = [
   {
     "kind": "timed",
     "timerName": "Cream",
-    "defaultSec": 240,
-    "minSec": 180,
-    "maxSec": 420,
-    "timerNote": "First look at 4 minutes. The spoon is the end. Often 4–6. Short of a rolling boil.",
+    "defaultSec": 120,
+    "minSec": 90,
+    "maxSec": 300,
+    "timerNote": "First look at 2 minutes. Stop looser than you want to plate — lemon, butter, and holding tighten it.",
     "phase": "Sauce",
     "where": "Seasoned skillet",
     "title": "Reduce the cream",
@@ -658,7 +658,7 @@ const STEPS = [
         "name": "heavy cream, 36% or higher"
       }
     ],
-    "body": "<p><strong>Pour</strong> in the <em>160 ml</em> cream. <strong>Simmer</strong>, lively and short of a rolling boil, <em>4–6 minutes</em>, until it coats a spoon.</p>\n    <p>The pan should be glazed, not smoking. If it is still smoking, off the heat for a few seconds, then the cream. Take the sauce a shade thicker than you want to spoon. The mushrooms loosen it when they come back.</p>"
+    "body": "<p><strong>Pour</strong> in the <em>160 ml</em> cream. <strong>Simmer</strong>, lively and short of a rolling boil, <em>2–4 minutes</em>, until it lightly coats a spoon.</p>\n    <p>The pan should be glazed, not smoking. If it is still smoking, off the heat for a few seconds, then the cream. Pull it a shade looser than you want to plate: dry-seared mushrooms barely loosen it, while the lemon, the <em>30 g</em> butter mount, and the hold all tighten it.</p>"
   },
   {
     "kind": "gate",
@@ -670,13 +670,13 @@ const STEPS = [
       {
         "type": "good",
         "glyph": "✓",
-        "head": "The line holds, then fills",
+        "head": "Lightly coats, line fills slowly",
         "text": "The mushrooms go back in."
       },
       {
         "type": "wait",
         "glyph": "!",
-        "head": "The line floods at once",
+        "head": "Thin like raw cream",
         "text": "Another minute at the same simmer. Not yet."
       },
       {
@@ -719,11 +719,11 @@ const STEPS = [
     "title": "Add the lemon",
     "uses": [
       {
-        "amt": "15 ml",
+        "amt": "20 ml",
         "name": "lemon juice"
       }
     ],
-    "body": "<p><strong>Off the heat, stir</strong> in the <em>15 ml</em> lemon juice. Leave it off the boil.</p>"
+    "body": "<p><strong>Off the heat, stir</strong> in the <em>20 ml</em> lemon juice. Leave it off the boil.</p>"
   },
   {
     "kind": "gate",
@@ -753,11 +753,24 @@ const STEPS = [
     ]
   },
   {
+    "kind": "plain",
+    "phase": "Finish",
+    "where": "Enameled saucepan",
+    "title": "Mount the butter",
+    "uses": [
+      {
+        "amt": "30 g",
+        "name": "cold unsalted butter"
+      }
+    ],
+    "body": "<p><strong>Off the heat, after the lemon, whisk</strong> in the <em>30 g</em> cold butter until the sauce looks glossy and coats a spoon. Leave it off the boil.</p>\n    <p>The <em>30 g</em> goes in every time. That is the whole mount.</p>"
+  },
+  {
     "kind": "gate",
     "phase": "Finish",
     "where": "Enameled saucepan",
     "title": "Read the lemon",
-    "body": "<p><strong>Taste</strong> the sauce, still off the heat. The lemon is already in.</p>",
+    "body": "<p><strong>Taste</strong> the sauce off the heat, now that the <em>30 g</em> butter is in.</p>\n    <p>Tasting after the butter mount calibrates acid against the full fat load.</p>",
     "branches": [
       {
         "type": "good",
@@ -772,19 +785,6 @@ const STEPS = [
         "text": "Add up to 10 ml more lemon, from the same lemon, off the heat. Taste again. Not yet."
       }
     ]
-  },
-  {
-    "kind": "plain",
-    "phase": "Finish",
-    "where": "Enameled saucepan",
-    "title": "Mount the butter",
-    "uses": [
-      {
-        "amt": "30 g",
-        "name": "cold unsalted butter"
-      }
-    ],
-    "body": "<p><strong>Off the heat, after the lemon, whisk</strong> in the <em>30 g</em> cold butter until the sauce looks glossy and coats a spoon. Leave it off the boil.</p>\n    <p>The <em>30 g</em> goes in every time. That is the whole mount.</p>"
   },
   {
     "kind": "gate",
