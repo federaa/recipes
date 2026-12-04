@@ -110,10 +110,9 @@ properly caramelized, a third of the liquid as stock, garnishes cooked in separa
 That working version has been cooked, and it was good. When it was filed on 2026-11-20, a red
 team that didn't know it had been cooked rebuilt it anyway. It read the 175 °C as a conventional
 number carried onto the fan dial, dropped it to 155 °C, and added a dozen more changes. All of
-that was reverted once the cook reported in. The proposals sit, unapplied, at the foot of the
-card. **Ask whether a card has been cooked before red-teaming its numbers. A good cook is a
-measurement, and arithmetic does not outrank it.** That is July's lesson, nearly repeated on the
-very recipe that taught it.
+that was reverted once the cook reported in. **Ask whether a card has been cooked before
+red-teaming its numbers. A good cook is a measurement, and arithmetic does not outrank it.** That
+is July's lesson, nearly repeated on the very recipe that taught it.
 
 ---
 
@@ -194,7 +193,7 @@ There are two clones, `~/Developer/recipes` on the Mac and `/home/dev/Developer/
 - Crispy 48-hour chicken legs with chimichurri, written and not yet cooked (red-teamed with Grok): 4 whole quarters splayed at the underside joint, salted 8 g/kg with 2 g pepper on the flesh only, 24 h pellicle gate, 25 min temper, cold medium-low render across two seasoned skillets, 200 / 175 °C convection finish to an 80–82 °C pull (83–85 °C landed + joint twist), and a 25 ml hot-salmuera parsley/Mediterranean-oregano/ají-molido chimichurri pooled under bare skin. After the first cook, file actual render and roast minutes, whether the 175 °C step-down was needed, and how the 1.5 g oregano read.
 - Cremini mushroom cream pepper was cooked on 2026-11-28 (good, a little thick, wanted more acid); the card is adjusted (cream pulled looser at 2–4 min, base lemon 15 → 20 ml, final lemon check moved after the 30 g butter mount) and needs a second cook to confirm.
 - Pan-seared ribeye was cooked on 2026-11-28 and came out fine; exact carryover degrees from the 50 °C pull are still unlogged.
-- Beef bourguignon's working method is cooked and good, at 175 °C on the Miele's convection, on the 1.36 kg batch. The card is now scaled to the Staub oval 37 cm, 8 L (sold as 8.5 qt): 2.00 kg, 750 ml wine, 375 ml stock. That scale has not been cooked. The red-team proposals at the foot of the card are untested, so try them one at a time or not at all.
+- Beef bourguignon's working method is cooked and good, at 175 °C on the Miele's convection, on the 1.36 kg batch. The card is now scaled to the Staub oval 37 cm, 8 L (sold as 8.5 qt): 2.00 kg, 750 ml wine, 375 ml stock. That scale has not been cooked. Optional untested tweaks kept here rather than on the card (try one at a time or not at all): dry-brine beef overnight uncovered on a rack, use unsalted stock, skim fat before the salt gate, re-crisp the held lardons in the mushroom pan, or finish thin sauce with beurre manié (15 g butter + 15 g flour).
 - North African mushroom & onion shakshuka was cooked on 2026-11-28 in the Le Creuset 3.5 qt braiser and was great; red bell pepper has been cut in half (200 g → 100 g) on both files. Exact reduction and egg-carryover minutes are still unlogged.
 - Hotteok Dutch baby, written and not yet cooked: NYT 6648's 3-egg / 65 g flour / 120 g milk ratio on a 25–26 cm cast-iron skillet at 200 °C convection, with a 15–20 minute batter rest, a stovetop brown-butter dark-sugar-nut filling built off-heat while it bakes, and fresh lemon or yuzu at the table. After the first cook, file the actual bake time to pull, rim height, and whether the sugar-to-citrus balance wants adjusting.
 - Pimentón roast chicken, for Thanksgiving 2026-11-26, in the register of Madre, Greenpoint: salted three

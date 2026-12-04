@@ -1,292 +1,141 @@
 # Pimentón Roast Chicken, Spiced Jus, Salsa Verde
 
-**Serves 4**, beside other Thanksgiving sides. One chicken of 1.8–2.2 kg. Spatchcock it, salt it, and leave it uncovered for three days. Roast it skin-up in a preheated cast-iron skillet at *210 °C convection*, and paint on brick-red pimentón oil in the last minutes. Serve it with a spiced jus made from a stock started this week, finished with Castelvetrano olives and Savagnin sous voile. Add a hand-chopped salsa verde, and potatoes crushed and crisped in the stock's chicken fat.
+**Serves 4** beside other sides (or **8 with two birds**, table below). One *1.8–2.2 kg* spatchcocked chicken salted *3 days* uncovered, roasted skin-up in preheated cast iron at *210 °C convection*, and painted with warm smoked-pimentón oil in the final minutes. Served over a roasted-wing jus finished with *Savagnin sous voile* and Castelvetrano olives, alongside knife-cut salsa verde and potatoes crisped in chicken fat.
 
 Companion file: `pimenton_roast_chicken_cook_live.html`
 
 ---
 
-## This cook: two birds
+## Scaling: One Bird vs. Two Birds (Serves 8)
 
-The 2026 Thanksgiving cook is **two birds, for 8**. The cook page carries these doses. The card below is written for one bird.
+The method below is written for one bird; `pimenton_roast_chicken_cook_live.html` carries the two-bird doses.
 
-| | One bird | **Two birds** |
+| Component | One bird (serves 4) | **Two birds (serves 8)** |
 |---|---|---|
-| Chickens, 1.8–2.2 kg | 1 | **2**, each salted at 8 g per kg of its own weight, with 2 g pepper each |
-| Wings | 1 kg | **1.5 kg**, on two trays |
-| Backbones and necks | 1 | **2** |
+| Chickens, 1.8–2.2 kg | 1 | **2**, salted at 8 g/kg of each bird's weight + 2 g pepper each |
+| Stock wings + backbones/necks | 1 kg + 1 | **1.5 kg** (on two trays) + **2** |
 | Onion / carrot / garlic | 150 g / 100 g / ½ head | **225 g / 150 g / 1 head** |
 | Thyme / bay / peppercorns | 3 sprigs / 1 / 2 g | **4 sprigs / 1 / 3 g** |
-| Tray deglaze / cold water | 200 ml / 2.5 L | **150 ml a tray / 3.5 L** |
-| Stock, then jus base | about 1.5 L, then 300 ml | **about 2.2 L, then 450 ml** (first look at 60 minutes) |
-| Pimentón oil | 30 ml oil, 3 + 1 g pimentón, 1 garlic, 1 g thyme | **doubled**, half per bird |
-| Jus finish | 15 ml fat, 1 garlic, 2 g pimentón, 0.5 g cumin, about 15 saffron threads, 50 ml sous voile, 20 g butter, 60 g olives, vinegar up to 5 ml | **× 1.5**: 22 ml, 2, 3 g, 0.75 g, about 20, 75 ml, 30 g, 90 g, up to 8 ml |
-| Salsa verde | 30 g parsley, 5 g mint, 15 g capers, 1 anchovy, ½ garlic, 1 zest, 10 ml vinegar, 100 ml oil | **doubled** |
-| Potatoes / chicken fat | 800 g / 40 ml | **1.6 kg / 80 ml**, in two pans |
+| Tray deglaze / cold water | 200 ml / 2.5 L | **150 ml per tray / 3.5 L** *(caps the 8 L Staub at ~5.9 L)* |
+| Stock → reduced jus base | ~1.5 L → 300 ml | **~2.2 L → 450 ml** *(first look at 60 min)* |
+| Pimentón oil | 30 ml oil, 3 + 1 g pimentón, 1 garlic, 1 g thyme | **Doubled**, half per bird |
+| Jus finish | 15 ml fat, 1 garlic, 2 g pimentón, 0.5 g cumin, 50 ml sous voile, 20 g butter, 60 g olives, ≤ 5 ml vinegar | **×1.5**: 22 ml fat, 2 garlic, 3 g pimentón, 0.75 g cumin, 75 ml sous voile, 30 g butter, 90 g olives, ≤ 8 ml vinegar |
+| Salsa verde | 30 g parsley, 5 g mint, 15 g capers, 1 anchovy, ½ garlic, 1 lemon zest, 10 ml vinegar, 100 ml oil | **Doubled** |
+| Potatoes / chicken fat | 800 g / 40 ml | **1.6 kg / 80 ml**, across two pans |
 
-**Why the jus is × 1.5 and not × 2.** The stock is capped by the pot. 1.5 kg of wings, two backbones, and 3.5 L of water come to about 5.9 L in the 8 L Staub, which still holds a bare simmer with the lid ajar. 2 kg of wings would crowd it. 450 ml of jus base is about 56 ml a plate for eight. That is still a pour, but not Madre's brothy 75 ml. For the full 75 ml a plate, make a second pot of stock.
-
-**The oven.** Two 30 cm skillets with handles probably will not sit side by side on one Miele shelf. Set them in the cold oven on Monday to check. On two shelves, swap them top to bottom at the first probe, because the fan does not even out two levels by itself. From there each bird has its own probe and its own pull. Pull each one at 63 °C breast and 80 °C thigh, without waiting for the other.
-
-**Not cooked at this scale, or at the other.** The two-bird numbers are the one-bird card scaled, and they are asserted.
-
----
-
-## Where it comes from
-
-This is in the register of Madre, Greenpoint. Their chicken is a half bird with crisp skin "layered with different Spanish spices", a spiced jus poured over it, and salsa verde on top (The Modest Menu, July 2024). An earlier review put it beside confit potatoes, escarole, olives and black garlic. Nothing published says how they cook it. This is not their recipe.
-
-Taken from Madre: the spices on the skin, the jus, the salsa verde, the potatoes and the olives. Left out: the escarole, because the table has sides, and the black garlic, because it would be a second sweet-dark note fighting the pimentón.
+*Two-bird oven note:* Check skillet fit cold on Day 1. If running two shelves, swap top-to-bottom at the 30-minute first probe, and pull each bird on its own probe (*63 °C* breast / *80 °C* thigh).
 
 ---
 
 ## Schedule
 
-Dinner is Thursday. *S* is the time you serve.
+*S* is serving time on Day 4 (e.g., Thursday).
 
 | When | Work | Hands-on |
 |---|---|---|
-| **Monday** | Spatchcock the bird, weigh it, salt it, and put it on a rack in the fridge, uncovered | 20 min |
-| **Tuesday** | Roast the wings and backbone, simmer the stock 4 h, strain and chill it | 40 min |
-| **Wednesday** | Lift the fat and reduce the stock to about 300 ml of jus base | 15 min, plus watching |
-| **Thursday S − 2:00** | Boil the potatoes, then crush them and hold | 30 min |
-| **S − 1:40** | Make the salsa verde and the pimentón oil | 20 min |
-| **S − 1:30** | Take the bird out of the fridge, uncovered. Heat the oven with the skillet in it | — |
-| **S − 1:10** | Bird in | — |
-| **S − 0:40** | First probe. Paint the oil on at a breast of 55 °C | 5 min |
-| **S − 0:30** | Pull at a breast of 63 °C. Rest it uncovered 15 min. Crisp the potatoes and build the jus while it rests | 15 min |
-| **S − 0:10** | Carve | 10 min |
+| **Day 1 (3 days out)** | Spatchcock, weigh, salt at 8 g/kg, rack uncovered in the fridge | 20 min |
+| **Day 2** | Roast wings and backbone, simmer stock 4 h, strain and chill | 40 min |
+| **Day 3** | Lift the set chicken fat and reduce stock to ~300 ml jus base | 15 min + watching |
+| **Day 4 · S − 2:00** | Boil potatoes, steam dry, crush flat, and hold | 30 min |
+| **S − 1:40** | Make the salsa verde and pimentón oil | 20 min |
+| **S − 1:30** | Bird out of the fridge, uncovered. Preheat oven + skillet to 210 °C | — |
+| **S − 1:10** | Bird into the oven | — |
+| **S − 0:40** | First probe; paint pimentón oil at ~55 °C breast | 5 min |
+| **S − 0:30** | Pull at 63 °C breast / 80 °C thigh; rest uncovered 15 min while crisping potatoes and finishing jus | 15 min |
+| **S − 0:10** | Carve and plate | 10 min |
 
 ---
 
-## Ingredients
+## Ingredients (One Bird)
 
-### The bird · Monday
+### The bird · Day 1
 - Whole chicken — **1.8–2.2 kg**
-- Fine sea salt — **8 g per kg** of the spatchcocked weight (0.8%)
+- Fine sea salt — **8 g per kg** of spatchcocked weight *(0.8%)*
 - Black pepper — **2 g**
 
-### Stock · Tuesday · Staub oval
-- Chicken wings — **1 kg**
-- The backbone and neck from the spatchcock
+### Stock · Day 2 · Staub oval
+- Chicken wings — **1 kg**, plus backbone and neck from the spatchcock
 - Onion, quartered — **150 g**
 - Carrot, in chunks — **100 g**
-- Garlic — **½ head**, halved across
-- Thyme — **3 sprigs**
-- Bay leaf — **1**
-- Black peppercorns — **2 g**
-- Cold water — **2.5 L**, to cover
-- No salt
+- Garlic, halved crosswise — **½ head**
+- Thyme — **3 sprigs**, bay leaf — **1**, black peppercorns — **2 g**
+- Water — **200 ml** *(tray deglaze)* + **2.5 L** cold water *(no salt)*
 
-### Pimentón oil · Thursday
+### Pimentón oil · Day 4
 - Olive oil — **30 ml**
-- Smoked pimentón, sweet (dulce) — **3 g**
-- Smoked pimentón, hot (picante) — **1 g**
+- Smoked pimentón, sweet (*dulce*) — **3 g**
+- Smoked pimentón, hot (*picante*) — **1 g**
 - Garlic, grated — **1 small clove**
-- Thyme leaves — **1 g**
+- Fresh thyme leaves — **1 g**
 
-### Spiced jus · Thursday
-- Jus base from Wednesday — about **300 ml**
-- Chicken fat from the stock — **15 ml**
+### Spiced jus · Day 4
+- Reduced jus base from Day 3 — **~300 ml**
+- Rendered chicken fat from the stock — **15 ml**
 - Garlic, thinly sliced — **1 clove**
 - Smoked pimentón, sweet — **2 g**
-- Cumin, ground — **0.5 g**
-- Saffron — **about 15 threads**, steeped in **15 ml** hot water
-- Tissot Savagnin Sous Voile 2020 — **50 ml**
+- Ground cumin — **0.5 g**
+- *2020 Tissot Savagnin Sous Voile* — **50 ml**
 - Cold unsalted butter — **20 g**
 - Castelvetrano olives, pitted and halved — **60 g**
-- Sherry vinegar — **up to 5 ml**, only after tasting with the salsa verde
+- Sherry vinegar — **up to 5 ml**, *only after tasting with the salsa verde*
 
-### Salsa verde · Thursday
+### Salsa verde · Day 4
 - Flat-leaf parsley leaves — **30 g**
-- Mint leaves — **5 g**
+- Fresh mint leaves — **5 g**
 - Capers, rinsed — **15 g**
 - Anchovy fillet — **1**
 - Garlic — **½ small clove**
 - Lemon — **1**, zest only
-- Sherry vinegar — **10 ml**
-- Olive oil — **100 ml**
+- Sherry vinegar — **10 ml** *(no added salt; capers and anchovy carry it)*
+- Extra-virgin olive oil — **100 ml**
 
-### Potatoes · Thursday
+### Potatoes · Day 4
 - Small waxy potatoes — **800 g**
-- Salt for the water — **10 g per litre**
-- Chicken fat from the stock — **40 ml**, made up with olive oil if short
-- Flaky salt — at the table
+- Salt, for boiling water — **10 g per litre**
+- Chicken fat from the stock — **40 ml** *(topped up with olive oil if short)*
+- Flaky sea salt — at the table
 
 ---
 
 ## Method
 
-### Monday
+### Day 1
+1. **Spatchcock and weigh.** **Cut** out the backbone with shears (save with the neck for Day 2), **press** the breastbone flat, **tuck** wing tips behind, and **weigh** the bird. Check cold fit in your largest cast-iron skillet (if legs ride up the wall, roast on a rack over a tray on Day 4).
+2. **Salt and air-dry.** **Salt** at *8 g per kg*—about a third under the breast and thigh skin, the rest over every surface—and **pepper** with *2 g*. **Leave** skin-up on a rack, uncovered, on the bottom fridge shelf for *3 days* (do not rinse or oil).
 
-#### 1. Spatchcock and weigh
-**Cut** out the backbone with shears and keep it, with the neck, for the stock. **Press** the breastbone flat. **Tuck** the wing tips behind the breast. **Weigh** the bird.
+### Day 2
+3. **Roast the bones.** **Roast** *1 kg* wings, backbone, and neck at *200 °C convection* until deep brown, turning once; first look at *45 minutes*.
+4. **Deglaze and load.** **Transfer** bones to the Staub, **deglaze** the hot tray with *200 ml* water into the pot, and **add** the aromatics and *2.5 L* cold water (no salt).
+5. **Simmer and chill.** **Bring** up slowly, skim foam, and **hold** at a bare simmer with the lid ajar for *4 hours* (do not boil or fat emulsifies in). **Strain** and **chill** overnight (*~1.5 L*).
 
-**Set** it in your largest cast-iron skillet. It should lie flat, with the legs inside the rim. That skillet is Thursday's roasting pan, preheated. If the bird is over 2.2 kg, or the legs ride up the wall, it roasts on a rack over a roasting tray instead, and the drippings come from the tray.
+### Day 3
+6. **Lift fat and reduce.** **Lift** off the set chicken fat cap and reserve for Day 4. **Simmer** the stock in a wide enameled braiser to *~300 ml* (*~45 minutes*): chill once it coats a spoon and holds a finger line cleanly.
 
-#### 2. Salt and air-dry
-**Salt** at *8 g per kg* of the spatchcocked weight. Put about a third under the skin of the breast and thighs, and the rest over every surface. **Pepper** it with *2 g*. **Leave** it skin-up on a rack, uncovered, on the bottom shelf of the fridge until Thursday.
-
-The skin should go tight, matte, and a little translucent. That dry skin is the crisp. Do not rinse it, and do not oil it before the roast.
-
-### Tuesday
-
-#### 3. Roast the bones
-**Roast** *1 kg* wings, the backbone, and the neck on a roasting tray at *200 °C convection* until deep brown, turning them once. First look at *45 minutes*.
-
-#### 4. Deglaze and cover
-**Move** the bones to the Staub. **Pour** *200 ml* water onto the hot tray, scrape up the fond, and add that to the pot. **Add** the onion, carrot, garlic, thyme, bay, peppercorns, and *2.5 L* cold water.
-
-#### 5. Simmer the stock
-**Bring** it up slowly over medium-low and skim the foam. **Hold** it at a bare simmer, an occasional bubble, with the lid ajar, for *4 hours*.
-
-A boil emulsifies the fat into the stock and clouds the jus. No salt, because the stock gets reduced by five.
-
-#### 6. Strain and chill
-**Strain** it through a fine sieve, pressing lightly. **Chill** it overnight. Expect about *1.5 L*.
-
-### Wednesday
-
-#### 7. Lift the fat
-**Lift** the set fat off the top and keep it. Thursday wants *15 ml* for the jus and *40 ml* for the potatoes.
-
-#### 8. Reduce the jus base
-**Reduce** the stock at a steady simmer in a wide enameled braiser to about *300 ml*. First look at *45 minutes*.
-
-> It coats a spoon, and a finger line across the back holds: chill it. It sets firm cold.
-> It is thin and runs back: keep reducing. Volume is the prior, the spoon decides.
-> It is gluey, or catching at the edges: off the heat, and loosen it with water, *30 ml* at a time.
-
-### Thursday
-
-#### 9. Boil the potatoes · S − 2:00
-**Start** *800 g* potatoes in cold water salted at *10 g per litre*. **Simmer** them until a knife slides through, about *20 minutes*. **Drain** them and let them steam dry for *5 minutes*. **Crush** each one flat to about *1.5 cm* and hold them on a tray.
-
-#### 10. Make the salsa verde · S − 1:40
-**Chop** *30 g* parsley and *5 g* mint by knife. **Mince** *15 g* capers, *1* anchovy, and *½* garlic clove together. **Stir** in the lemon zest, *10 ml* sherry vinegar, and *100 ml* olive oil.
-
-Use a knife, not a blender: a blender bruises the herbs to grey and emulsifies the oil. Do not salt it. The capers and the anchovy are its salt, and it gets tasted with the chicken.
-
-#### 11. Make the pimentón oil
-**Warm** *30 ml* olive oil with the grated garlic and *1 g* thyme for *1 minute*, just until it smells sweet. **Take** it off the heat, then **stir** in *3 g* sweet and *1 g* hot pimentón.
-
-Off the heat, because pimentón scorches in seconds in hot oil and turns bitter.
-
-#### 12. Heat the oven and the skillet · S − 1:30
-**Heat** the oven to *210 °C convection* with the cast-iron skillet inside, for *20 minutes*. **Take** the bird out of the fridge, uncovered on its rack.
-
-Twenty minutes on the counter is the floor; pulling it up to *S − 2:00* (when you start the potatoes) knocks more chill off the bone side. Keep it uncovered so the dry skin does not sweat, and do not leave it out past an hour.
-
-#### 13. Roast · S − 1:10
-**Lay** the bird skin-up in the hot skillet. **Roast** it on the middle shelf. First probe at *30 minutes*, in the deepest part of the breast.
-
-#### 14. Read the breast
-
-> At about *55 °C*: paint it now.
-> Under *50 °C*: *5 more minutes*, then probe again.
-> Skin already mahogany at the edges: paint it now, and probe every *3 minutes* from here.
-
-#### 15. Paint and finish
-**Brush** the pimentón oil over all the skin. **Roast** until the breast reads *63 °C* and the thigh *80 °C*. First look at *8 minutes*.
-
-The oil goes on late because pimentón burns long before the bird is done. At 210 °C it has minutes, not the whole roast.
-
-#### 16. Pull
-
-> Breast *63 °C*, thigh *80 °C* or over: lift the bird to a rack to rest.
-> Breast under *63 °C*: *3 more minutes*, then probe again.
-> Breast *63 °C* but thigh under *78 °C*: cut the legs off at the hip, put them back in the skillet skin-up for *5–8 minutes*, and rest the breast.
-
-#### 17. Rest, uncovered · S − 0:30
-**Rest** it uncovered on the rack for *15 minutes*. **Pour** the skillet drippings into a cup and let the fat rise.
-
-Uncovered, so the skin stays crisp. A tent steams it. The breast carries over to about *65–66 °C*.
-
-#### 18. Crisp the potatoes
-**Heat** *40 ml* chicken fat in a second cast-iron or carbon-steel pan over medium-high. **Crisp** the crushed potatoes until deep gold on both sides, about *6 minutes* a side.
-
-#### 19. Build the jus
-**Warm** *15 ml* chicken fat with the sliced garlic over medium until the garlic is pale gold. **Take** it off the heat, stir in *2 g* pimentón and *0.5 g* cumin for *20 seconds*, then **pour** in *50 ml* sous voile and the saffron with its water. **Reduce** it by half. **Add** the jus base and the drippings from under the fat, and simmer until it coats a spoon.
-
-#### 20. Mount and finish the jus
-**Whisk** in *20 g* cold butter off the boil. **Add** *60 g* olives to warm through.
-
-The wine goes in at the finish, not into the stock on Tuesday, because four hours of simmering would take its nose. This way its flor note reaches the plate.
-
-#### 21. Taste the jus
-**Taste** it on a piece of chicken with a little salsa verde.
-
-> It snaps into focus: done.
-> Flat: *5 ml* sherry vinegar, then salt in *0.5 g* steps, tasting between each.
-> Salty: no salt. Loosen it with water, *30 ml* at a time.
-
-Taste it with the salsa verde, because that is how it is eaten. The salsa verde already brings vinegar and zest, so the jus vinegar comes second and only if it is needed.
-
-#### 22. Carve · S − 0:10
-**Cut** off the legs and split each at the knee joint. **Take** the breasts off the bone in whole lobes, then **slice** them thick across. Keep the skin up throughout.
-
-#### 23. Plate
-**Pool** the jus and olives on a warm platter. **Set** the chicken on it, skin up and clear of the liquid. **Spoon** salsa verde across the cut faces, not over the skin. **Pile** the potatoes alongside and finish them with flaky salt. **Pass** the rest of the jus at the table.
-
-Madre pours its jus over the bird. Here it goes under, because a jus poured over skin you dried for three days softens it before it reaches the table.
+### Day 4
+7. **Boil and crush potatoes (S − 2:00).** **Start** *800 g* potatoes in cold water salted at *10 g/L*, **simmer** *~20 minutes* until tender, **drain** and steam dry *5 minutes*, then **crush** each flat to *~1.5 cm* and hold.
+8. **Make the salsa verde (S − 1:40).** **Chop** parsley and mint **by knife** (never a blender), **mince** capers, anchovy, and garlic together, and **stir** in lemon zest, *10 ml* sherry vinegar, and *100 ml* olive oil.
+9. **Make the pimentón oil.** **Warm** *30 ml* olive oil with grated garlic and thyme for *1 minute* until sweet, **pull** off the heat, and **stir** in *3 g* sweet + *1 g* hot pimentón so it blooms without scorching.
+10. **Preheat and temper (S − 1:30).** **Heat** the oven to *210 °C* (`Convection Bake`) with the empty cast-iron skillet inside for *20 minutes*. **Take** the bird out of the fridge, uncovered on its rack (pulling up to *S − 2:00* is fine to knock more bone chill off; not past an hour).
+11. **Roast (S − 1:10).** **Lay** skin-up in the hot skillet and **roast** on the middle shelf; first probe at *30 minutes* in the deepest breast:
+    > *~55 °C* breast (or edges already mahogany): paint the pimentón oil on now.
+    > Under *50 °C* with pale skin: *5 minutes* more, then re-probe.
+12. **Paint and finish.** **Brush** the pimentón oil across all the skin and **roast** on (*~8 minutes* first look) until the breast reads *63 °C* and the thigh *80 °C*:
+    > *63 °C* breast and *80 °C*+ thigh: lift onto a rack to rest.
+    > *63 °C* breast, thigh under *78 °C*: cut legs off at the hip, return skin-up to the skillet for *5–8 minutes*, and rest the breast.
+13. **Rest uncovered (S − 0:30).** **Rest** uncovered *15 minutes* (breast carries to *65–66 °C*; never tent). **Pour** skillet drippings into a cup so the fat rises.
+14. **Crisp the potatoes.** **Crisp** the crushed potatoes in *40 ml* chicken fat over medium-high until deep gold, *~6 minutes* a side.
+15. **Finish the jus.** **Warm** *15 ml* chicken fat and sliced garlic in an enameled saucepan to pale gold, **pull** off the heat to stir in *2 g* sweet pimentón and *0.5 g* cumin for *20 seconds*, **pour** in *50 ml* *Savagnin sous voile*, and **reduce** by half. **Add** the *300 ml* jus base and defatted skillet drippings, **simmer** to coat a spoon, then off the boil **whisk** in *20 g* cold butter and **warm** *60 g* olives through.
+16. **Taste the jus with the verde.** **Taste** a piece of chicken with jus and salsa verde together—if flat, add up to *5 ml* sherry vinegar and salt in *0.5 g* steps; if salty, loosen with water *30 ml* at a time.
+17. **Carve and plate (S − 0:10).** **Carve** legs (split at the knee) and thick crosswise breast slices, keeping skin up. **Pool** jus and olives on a warm platter, **set** chicken on top clear of the liquid, **spoon** salsa verde onto cut meat faces (not the skin), and **pile** crispy potatoes alongside with flaky salt.
 
 ---
 
-## The call
+## Notes
 
-Roast it spatchcocked, salted three days and uncovered, skin-up in preheated cast iron at *210 °C convection*. Pull at a breast of *63 °C* and a thigh of *80 °C*, and rest it uncovered. Paint on the pimentón in the last minutes. Make the jus from a stock started this week, and finish it with Savagnin, olives, butter, and salt only after tasting it with the salsa verde.
+- **Vinegar substitute:** If out of sherry vinegar, use **apple cider vinegar** at ~1.25× volume (*12–13 ml* in one-bird salsa verde, *20–25 ml* for two birds); skip sweet white balsamic condiments.
+- **Optional saffron:** If you want an extra floral thread in the jus, steep ~15 saffron threads in *15 ml* hot water and add with the wine in Step 15 (easily omitted since pimentón, cumin, and *sous voile* already carry plenty of character).
 
----
+## Wine
 
-## Red team
-
-**Temperature and vessel.** High-heat spatchcock is usually written for about 230 °C conventional. Lowered 20 °C for the Miele, that is *210 °C convection*. That figure is converted, not cooked here. The skillet is preheated so the bone side starts cooking immediately and the bird finishes evenly. The 17" paella pan was the first thought, but at 43 cm, plus handles, it very likely overhangs the Miele cavity, so measure it before using it. Cast iron is fine for a dry roast. The jus is made in the enameled braiser and an enameled saucepan, because it is salty and wet. The drippings come out of the cast iron, and the skillet is not deglazed with wine.
-
-**Volatile flavors.** Pimentón scorches, so it goes on late on the skin and off the heat in the jus. The sous voile goes into the jus at the finish, not the stock. Saffron is steeped and added at the finish. The herbs in the salsa verde are cut the same afternoon.
-
-**Fat.** There is a lot of it: the skin, the chicken fat on the potatoes, 20 g of butter in the jus, and 100 ml of oil in the salsa verde. The salsa verde's vinegar and lemon zest are the counterweight, which is the lesson from the morel cream. The stock is skimmed and its fat lifted cold, so the jus is not greasy.
-
-**Salt, stacked.**
-
-| Source | Salt | Basis |
-|---|---|---|
-| Bird, 0.8% of about 2 kg spatchcocked | about 16 g | Computed. Bones are about a quarter of the weight, so the meat sees about 1% |
-| Stock and jus base | none added | The reduction concentrates only what the bones gave |
-| Olives, 60 g | about 2 g | Asserted, brined olives at about 3–4% |
-| Capers 15 g, rinsed, and 1 anchovy | about 1–1.5 g | Asserted |
-| Potato water, 10 g per litre | about 0.5% in the potato | Asserted, from typical pickup |
-| Butter | none | Unsalted |
-
-The bird is set at 0.8% instead of the house 1% because the plate brings olives, capers, and anchovy beside it. The jus gate tastes everything together and salts last, in half-gram steps.
-
-**Acid, stacked.** There is the salsa verde's 10 ml of sherry vinegar plus lemon zest, the 50 ml of sous voile reduced by half, the olive brine, and an optional 5 ml of vinegar in the jus. That last one is conditional, and it is tasted with the salsa verde first, so the two vinegars do not double up.
-
-**Technique gaps, closed.**
-- The bird might not lie flat in the skillet. That is checked on Monday, with a rack and tray as the fallback.
-- Breast and thigh might finish apart. The pull gate takes the legs back in.
-- A tent would soften the skin, so it rests uncovered.
-- A boiled stock would cloud the jus, so it is held at a bare simmer.
-- Reducing to a number can overshoot, so the spoon test decides.
-- Pimentón burns on the skin, so it is painted late, with a gate on the skin color.
-
-**Technique stacking.** This is a new build. The bourguignon rule says departures from a tested recipe should be few. There is no tested recipe here, so the rule becomes: no component may be novel. Each one is the standard version of its technique, and the inventions are limited to the spice and wine choices, which are flavor, not structure. If something has to go on the day, the salsa verde and the potatoes can be dropped without touching the bird or the jus.
-
-**Quantity.** A 2 kg bird is four plates with other sides. 300 ml of jus is about 75 ml a plate, a brothy plate the way Madre does it. 800 g of potatoes serves four. For eight, see *This cook: two birds* above. The stock is capped by the 8 L pot at about 450 ml of jus base.
-
-**Wine.** Use the **2020 Tissot Savagnin Sous Voile**, of which the export lists 7 bottles. 50 ml goes in the jus and the rest is poured at the table. It is the Jura's flor wine, the closest thing in the cellar to the fino a Spanish kitchen would reach for, and it meets the pimentón, saffron, and olives head-on. For a red, pour the **2022 Tissot Trousseau Singulier** (4 bottles), which is light enough not to flatten the chicken.
-
----
-
-## Numbers
-
-**Computed.** Bird salt is 8 g per kg, at 0.8%. The oven is 210 °C convection, from about 230 °C conventional minus 20 °C.
-
-**Asserted, not cooked in this kitchen.** Everything else:
-- The roast's first probe at 30 minutes, and roughly 40–50 minutes in total.
-- The pull at a breast of 63 °C and a thigh of 80 °C. The 63 °C relies on carryover through the uncovered rest to reach about 65–66 °C.
-- The bone roast at 45 minutes, the stock at 4 hours and about 1.5 L, and the reduction to about 300 ml in about 45 minutes.
-- All of the spice, oil, herb, wine, and olive quantities.
-- The potato timings.
-- The salt carried by the olives, capers, anchovy, and potato water.
-
-**Not yet cooked.** After Thursday, file what the roast actually took, where breast and thigh landed against each other, and whether the jus wanted the vinegar.
+- **White:** **2020 Tissot Savagnin Sous Voile** — already open for the jus, and its *flor* note locks directly into smoked pimentón, olives, capers, and anchovy *(companion non-oxidative white for a crowd: **2018 Emidio Pepe Trebbiano d'Abruzzo, 1.5 L** or **2022 Hiyu Aesalon**)*.
+- **Red:** **2020** or **2022 Tissot Trousseau Singulier** — high acid and pale enough not to flatten roast chicken.

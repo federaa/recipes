@@ -33,13 +33,13 @@ Pairing questions use `cellartracker-export-2026-11-28.csv`. The cook's correcti
 
 Every recipe is two files in a folder named for the dish:
 
-1. A markdown recipe: the card, any departures from a source and why, the salt and acid audit, and which numbers are measured versus asserted.
+1. A clean markdown recipe card that reads like a normal recipe: title and yield/vessel summary, schedule (if multi-day or multi-stream), ingredients, method (keeping the judgment gates and concise stove-side notes under the steps), and optional brief cook's notes or wine pairing. Do not put red-team sections, salt/acid audit tables, measured-versus-asserted ledgers, `The call` summaries, or source post-mortems inside the recipe markdown.
 2. A cook-it-live HTML file derived from `cook-it-live/template.html`.
 
 Rules for that HTML, and the changelog of engine changes, live in `cook-it-live/SKILL.md`. Start from the template. Keep its engine. If a real failure shows up while you build or cook, fix it in the template and in the dish file, and add a changelog entry. A reskin is not an improvement.
 
 An action line starts with a verb and carries a quantity or a time. Reasoning goes in the note under the step, not in the verb.
 
-Before a recipe is locked, red-team the load-bearing assumptions, not only salt and acid: temperature and whether the vessel can actually hold it, wine or any other volatile flavor, fat, salt stacked across the whole build, acid stacked the same way, technique gaps, and quantity calibration. One clear recommendation with a reason. Where a number cannot be stated honestly, give a target and a control loop.
+Before a recipe is locked and written to the repo, red-team the load-bearing assumptions **in chat with the cook**: temperature and whether the vessel can actually hold it, wine or any other volatile flavor, fat, salt stacked across the whole build, acid stacked the same way, technique gaps, quantity calibration, and what is measured versus asserted. One clear recommendation with a reason. Where a number cannot be stated honestly, give a target and a control loop. Methodology and post-cook lessons belong in `cooking_memories_and_thoughts.md`, not on the recipe cards.
 
 After a cook, add what the dish taught to `cooking_memories_and_thoughts.md`, especially a failure.
