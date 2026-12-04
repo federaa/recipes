@@ -191,6 +191,7 @@ There are two clones, `~/Developer/recipes` on the Mac and `/home/dev/Developer/
 
 ## Open threads
 
+- Crispy 48-hour chicken legs with chimichurri, written and not yet cooked (red-teamed with Grok): 4 whole quarters splayed at the underside joint, salted 8 g/kg with 2 g pepper on the flesh only, 24 h pellicle gate, 25 min temper, cold medium-low render across two seasoned skillets, 200 / 175 °C convection finish to an 80–82 °C pull (83–85 °C landed + joint twist), and a 25 ml hot-salmuera parsley/Mediterranean-oregano/ají-molido chimichurri pooled under bare skin. After the first cook, file actual render and roast minutes, whether the 175 °C step-down was needed, and how the 1.5 g oregano read.
 - Cremini mushroom cream pepper was cooked on 2026-11-28 (good, a little thick, wanted more acid); the card is adjusted (cream pulled looser at 2–4 min, base lemon 15 → 20 ml, final lemon check moved after the 30 g butter mount) and needs a second cook to confirm.
 - Pan-seared ribeye was cooked on 2026-11-28 and came out fine; exact carryover degrees from the 50 °C pull are still unlogged.
 - Beef bourguignon's working method is cooked and good, at 175 °C on the Miele's convection, on the 1.36 kg batch. The card is now scaled to the Staub oval 37 cm, 8 L (sold as 8.5 qt): 2.00 kg, 750 ml wine, 375 ml stock. That scale has not been cooked. The red-team proposals at the foot of the card are untested, so try them one at a time or not at all.
